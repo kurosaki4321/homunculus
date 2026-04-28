@@ -1,12 +1,36 @@
-# Homunculus - Intelligent Security AI
+# \# 🧠 HOMUNCULUS - Intelligent Security AI
 
-## Installation
-1. Install Python
-2. Run: pip install -r requirements.txt
-3. Run: python homunculus.py
+# 
 
-## Commands
-- status - Check system status
-- scan - Run security scan
-- help - Show help
-- quit - Exit
+# \[!\[License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+# \[!\[Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+
+# 
+
+# \*\*Homunculus\*\* is a self-learning security AI that improves with every interaction.
+
+# 
+
+# \## 🚀 Quick Start
+
+# 
+
+# ```bash
+
+# \# Clone or navigate to folder
+
+# cd C:\\homunculus
+
+# 
+
+# \# Install dependencies
+
+# pip install -r requirements.txt
+
+# 
+
+# \# Run Homunculus
+
+# python homunculus.py
+

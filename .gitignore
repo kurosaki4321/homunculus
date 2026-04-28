@@ -1,5 +1,12 @@
-__pycache__/
+﻿__pycache__/
 *.pyc
-*.log
+*.pyo
+*.so
 env/
 venv/
+*.log
+*.pkl
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
